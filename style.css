@@ -192,3 +192,78 @@ nav a:hover {
     border-top: 1px solid rgba(255,255,255,0.3);
     padding-top: 1.5rem;
 }
+
+/* ===== Pagina de FAQ ===== */
+.faq {
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 2rem 1rem 4rem;
+}
+
+.faq h1 {
+    text-align: center;
+    font-size: clamp(1.8rem, 5vw, 2.6rem);
+    margin-bottom: 0.5rem;
+    background: linear-gradient(90deg, #ff0055, #ff8c00);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.faq .subtitulo {
+    text-align: center;
+    color: #666;
+    margin-bottom: 2rem;
+}
+
+.faq details {
+    background: #f7f7f7;
+    border: 1px solid #e5e5e5;
+    border-left: 4px solid #ff8c00;
+    border-radius: 8px;
+    padding: 1rem 1.2rem;
+    margin-bottom: 0.8rem;
+    transition: box-shadow 0.2s ease;
+}
+
+.faq details:hover {
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.1);
+}
+
+.faq summary {
+    cursor: pointer;
+    font-weight: 700;
+    list-style: none;
+    position: relative;
+    padding-right: 1.5rem;
+}
+
+.faq summary::-webkit-details-marker {
+    display: none;
+}
+
+.faq summary::after {
+    content: '+';
+    position: absolute;
+    right: 0;
+    top: 0;
+    font-size: 1.3rem;
+    color: #ff8c00;
+    transition: transform 0.2s ease;
+}
+
+.faq details[open] summary::after {
+    content: '−';
+}
+
+.faq details p {
+    margin-top: 0.8rem;
+    color: #333;
+    line-height: 1.5;
+}
+
+.faq .cta-final {
+    display: block;
+    text-align: center;
+    margin-top: 2rem;
+}
