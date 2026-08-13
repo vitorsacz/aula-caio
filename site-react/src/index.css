@@ -1,0 +1,273 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+}
+
+nav {
+    padding: 1rem;
+}
+
+nav a {
+    color: inherit;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+nav a.active {
+    text-decoration: underline;
+}
+
+.splash {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: #111;
+}
+
+.splash img {
+    max-width: 280px;
+    width: 60%;
+    opacity: 0;
+    animation: entrada 1.5s ease forwards;
+}
+
+.splash p {
+    color: #fff;
+    margin-top: 1.5rem;
+    font-weight: 600;
+    opacity: 0;
+    animation: entrada 1.5s ease forwards 0.3s;
+}
+
+@keyframes entrada {
+    from {
+        opacity: 0;
+        transform: scale(0.8) translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+    }
+}
+
+/* ===== Pagina de venda da guitarra ===== */
+.venda {
+    min-height: 100vh;
+    background: linear-gradient(-45deg, #1a0033, #4b0082, #ff8c00, #1a0033);
+    background-size: 400% 400%;
+    animation: fundoAnimado 12s ease infinite;
+    color: #fff;
+    text-align: center;
+    padding: 2rem 1rem 4rem;
+}
+
+@keyframes fundoAnimado {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+.venda .badge {
+    display: inline-block;
+    background: #ff0055;
+    color: #fff;
+    font-weight: 700;
+    padding: 0.4rem 1.2rem;
+    border-radius: 999px;
+    letter-spacing: 1px;
+    animation: piscar 1.2s ease-in-out infinite;
+    margin-bottom: 1rem;
+}
+
+@keyframes piscar {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50% { opacity: 0.7; transform: scale(1.08); }
+}
+
+.venda h1 {
+    font-size: clamp(2rem, 6vw, 3.5rem);
+    font-weight: 700;
+    text-shadow: 0 0 20px rgba(255, 215, 0, 0.8);
+    margin-bottom: 0.5rem;
+}
+
+.venda .subtitulo {
+    font-size: 1.2rem;
+    font-weight: 400;
+    margin-bottom: 2rem;
+    color: #ffd700;
+}
+
+.venda .foto-guitarra {
+    max-width: 320px;
+    width: 80%;
+    border-radius: 12px;
+    animation: brilho 2s ease-in-out infinite, flutuar 3s ease-in-out infinite;
+    margin: 1.5rem auto;
+}
+
+@keyframes brilho {
+    0%, 100% { filter: drop-shadow(0 0 15px gold); }
+    50% { filter: drop-shadow(0 0 45px gold); }
+}
+
+@keyframes flutuar {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-15px); }
+}
+
+.venda .precos {
+    margin: 1.5rem 0;
+}
+
+.venda .precos .de {
+    text-decoration: line-through;
+    color: #ccc;
+    font-size: 1.2rem;
+    margin-right: 0.8rem;
+}
+
+.venda .precos .por {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #00ff88;
+    text-shadow: 0 0 15px #00ff88;
+}
+
+.venda ul.vantagens {
+    list-style: none;
+    max-width: 480px;
+    margin: 2rem auto;
+    text-align: left;
+}
+
+.venda ul.vantagens li {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(4px);
+    padding: 0.8rem 1rem;
+    margin-bottom: 0.6rem;
+    border-radius: 8px;
+    border-left: 4px solid #ffd700;
+}
+
+.venda .cta {
+    display: inline-block;
+    background: linear-gradient(90deg, #ff0055, #ff8c00);
+    color: #fff;
+    font-weight: 700;
+    font-size: 1.3rem;
+    padding: 1rem 2.5rem;
+    border-radius: 999px;
+    text-decoration: none;
+    margin-top: 1rem;
+    box-shadow: 0 0 25px rgba(255, 0, 85, 0.7);
+    animation: pulsar 1.5s ease-in-out infinite;
+}
+
+@keyframes pulsar {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.06); }
+}
+
+.venda .urgencia {
+    margin-top: 1rem;
+    font-weight: 600;
+    color: #ff5555;
+}
+
+.venda .depoimento {
+    max-width: 500px;
+    margin: 2.5rem auto 0;
+    font-style: italic;
+    color: #eee;
+    border-top: 1px solid rgba(255,255,255,0.3);
+    padding-top: 1.5rem;
+}
+
+/* ===== Pagina de FAQ ===== */
+.faq {
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 2rem 1rem 4rem;
+}
+
+.faq h1 {
+    text-align: center;
+    font-size: clamp(1.8rem, 5vw, 2.6rem);
+    margin-bottom: 0.5rem;
+    background: linear-gradient(90deg, #ff0055, #ff8c00);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.faq .subtitulo {
+    text-align: center;
+    color: #666;
+    margin-bottom: 2rem;
+}
+
+.faq details {
+    background: #f7f7f7;
+    border: 1px solid #e5e5e5;
+    border-left: 4px solid #ff8c00;
+    border-radius: 8px;
+    padding: 1rem 1.2rem;
+    margin-bottom: 0.8rem;
+    transition: box-shadow 0.2s ease;
+}
+
+.faq details:hover {
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.1);
+}
+
+.faq summary {
+    cursor: pointer;
+    font-weight: 700;
+    list-style: none;
+    position: relative;
+    padding-right: 1.5rem;
+}
+
+.faq summary::-webkit-details-marker {
+    display: none;
+}
+
+.faq summary::after {
+    content: '+';
+    position: absolute;
+    right: 0;
+    top: 0;
+    font-size: 1.3rem;
+    color: #ff8c00;
+    transition: transform 0.2s ease;
+}
+
+.faq details[open] summary::after {
+    content: '−';
+}
+
+.faq details p {
+    margin-top: 0.8rem;
+    color: #333;
+    line-height: 1.5;
+}
+
+.faq .cta-final {
+    display: block;
+    text-align: center;
+    margin-top: 2rem;
+}
